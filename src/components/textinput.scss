@@ -1,0 +1,13 @@
+@use '../colors' as *;
+
+.input {
+	margin-bottom: 1.8rem;
+
+	input {
+		transition: border 0.3s;
+	}
+
+	&.error input {
+		border: 1px solid $red;
+	}
+}

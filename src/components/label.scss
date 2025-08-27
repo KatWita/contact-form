@@ -1,0 +1,12 @@
+@use '../colors' as *;
+
+.input__label {
+	display: inline-block;
+	margin-bottom: 0.8rem;
+}
+
+.input__star {
+	margin-left: 5px;
+	color: $green-600;
+	font-weight: bold;
+}
